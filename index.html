@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio | Astrid Girón</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">JISSEL<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#inicio" class="nav-item">Inicio</a></li>
+                <li><a href="#experiencia" class="nav-item">Experience</a></li>
+                <li><a href="#contacto" class="nav-item">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="title-reveal">Diseño <span>Código</span> Solución.</h1>
+                <p class="bio-text">
+                    Soy Astrid Giron, desarrolladora especializada en crear puentes entre la lógica y la estética. Mi enfoque combina la potencia de la ingeniería con la elegancia del diseño moderno.
+                </p>
+                <div class="hero-btns">
+                    <a href="#contacto" class="btn-rose">Iniciar Proyecto</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="image-border"></div>
+                <img src="mi-foto.jpg" alt="Perfil" class="profile-img">
+            </div>
+        </div>
+    </section>
+
+    <section id="experiencia" class="skills">
+        <h2 class="section-tag">// Mi Experiencia</h2>
+        
+        <div class="carousel-container">
+            <div class="carousel-track-wrapper">
+                <div class="carousel-track" id="track">
+                    <div class="skill-card">
+                        <div class="card-icon"><i class="fa-solid fa-code"></i></div>
+                        <h3>Taller de Software</h3>
+                        <p>Liderazgo de equipos técnicos bajo metodologías Ágiles (Scrum). Control de versiones avanzado con Git y despliegue continuo.</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="card-icon"><i class="fa-solid fa-database"></i></div>
+                        <h3>Bases de Datos</h3>
+                        <p>Arquitectura de datos relacionales y NoSQL. Optimización de consultas complejas, normalización y seguridad de la información.</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="card-icon"><i class="fa-solid fa-microchip"></i></div>
+                        <h3>Sistemas Embebidos</h3>
+                        <p>Integración de hardware y software mediante C++ para control industrial y automatización residencial inteligente.</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="fa-solid fa-layer-group card-icon"></div>
+                        <h3>Fullstack Web</h3>
+                        <p>Creación de interfaces responsivas de alto impacto utilizando las últimas tecnologías de renderizado y diseño UI.</p>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="card-icon"><i class="fa-solid fa-code"></i></div>
+                        <h3>Taller de Software</h3>
+                        <p>Liderazgo de equipos técnicos bajo metodologías Ágiles (Scrum). Control de versiones avanzado con Git y despliegue continuo.</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="card-icon"><i class="fa-solid fa-database"></i></div>
+                        <h3>Bases de Datos</h3>
+                        <p>Arquitectura de datos relacionales y NoSQL. Optimización de consultas complejas, normalización y seguridad de la información.</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="card-icon"><i class="fa-solid fa-microchip"></i></div>
+                        <h3>Sistemas Embebidos</h3>
+                        <p>Integración de hardware y software mediante C++ para control industrial y automatización residencial inteligente.</p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="fa-solid fa-layer-group card-icon"></div>
+                        <h3>Fullstack Web</h3>
+                        <p>Creación de interfaces responsivas de alto impacto utilizando las últimas tecnologías de renderizado y diseño UI.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contact">
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <h2>¿Quieres Contactarme?<br><span>Hagámosla real.</span></h2>
+            </div>
+            
+            <div class="form-card">
+                <form id="portfolio-form">
+                    <div class="input-row">
+                        <div class="input-group">
+                            <input type="text" id="name" required placeholder=" ">
+                            <label>Tu nombre</label>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" id="email" required placeholder=" ">
+                            <label>Email</label>
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <textarea id="message" required placeholder=" "></textarea>
+                        <label>Tu mensaje</label>
+                    </div>
+                    <button type="submit" class="send-btn">
+                        <span>Enviar</span>
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                    <div id="status"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
